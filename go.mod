@@ -1,8 +1,6 @@
 module github.com/goguardian/goguardian-go-kcl
 
-go 1.19
-
-toolchain go1.27.3
+go 1.27.4
 
 require (
 	github.com/aws/aws-sdk-go v1.44.245
